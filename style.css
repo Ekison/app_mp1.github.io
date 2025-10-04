@@ -1,62 +1,70 @@
 /* Reset และตั้งค่าพื้นฐาน */
 
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    }
-  
-  body {
-  background: linear-gradient(135deg, #1d3557, #457b9d);
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  height: 100vh;
-  color: #fff;
-  }
-  
-  /* กล่องหลัก */
-  .dashboard {
-  background: #ffffff10;
-  backdrop-filter: blur(10px);
-  border-radius: 16px;
-  padding: 30px;
-  width: 400px;
-  text-align: center;
-  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
-  animation: fadeIn 1s ease;
-  }
-  
-  .dashboard h1 {
-  font-size: 1.8em;
-  margin-bottom: 20px;
-  letter-spacing: 1px;
-  }
-  
-  /* card ของข้อมูล */
-  .card {
-  background: #ffffff20;
-  padding: 20px;
-  margin: 15px 0;
-  border-radius: 12px;
-  box-shadow: inset 0 2px 6px rgba(0,0,0,0.2);
-  transition: transform 0.3s ease;
-  }
-   
-  /* หัวข้อ card */
-  .card h2 {
-  margin-bottom: 10px;
-  font-weight: 500;
-  color: #f1faee;
-  }
-  
-  /* ตัวเลข */
-  .card p {
-  font-size: 2em;
-  font-weight: bold;
-  color: #a8dadc;
-  transition: color 0.5s ease;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   }
 
-  
+body {
+background: linear-gradient(135deg, #1d3557, #457b9d);
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+color: #fff;
+}
+
+/* กล่องหลัก */
+.dashboard {
+background: #ffffff10;
+backdrop-filter: blur(10px);
+border-radius: 16px;
+padding: 30px;
+width: 400px;
+text-align: center;
+box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+animation: fadeIn 1s ease;
+}
+
+.dashboard h1 {
+font-size: 1.8em;
+margin-bottom: 20px;
+letter-spacing: 1px;
+}
+
+/* card ของข้อมูล */
+.card {
+background: #ffffff20;
+padding: 20px;
+margin: 15px 0;
+border-radius: 12px;
+box-shadow: inset 0 2px 6px rgba(0,0,0,0.2);
+transition: transform 0.3s ease;
+}
+
+.card:hover {
+transform: translateY(-5px);
+}
+
+/* หัวข้อ card */
+.card h2 {
+margin-bottom: 10px;
+font-weight: 500;
+color: #f1faee;
+}
+
+/* ตัวเลข */
+.card p {
+font-size: 2em;
+font-weight: bold;
+color: #a8dadc;
+transition: color 0.5s ease;
+}
+
+/* แอนิเมชันนุ่มๆ */
+@keyframes fadeIn {
+from { opacity: 0; transform: translateY(20px); }
+to { opacity: 1; transform: translateY(0); }
+}
